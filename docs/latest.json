@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28T16:01:36.354046",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (10): Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware | Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators | Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access\n\ud83d\udfe0 HIGH (4): Q-Dir and DesktopOK Windows utilities compromised to push Python RAT | New Boston Scientific data breach exposes personal, medical info | Malwarebytes Antivirus: Get 50% off during Black Friday 2026\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-11-29T16:03:47.779247",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (8): Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware | Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators | Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access\n\ud83d\udfe0 HIGH (6): New Balance Japan suffers breach exposing 3.7 million customer records | Webz.io launches self-service dark web APIs with free monthly credits | College Board confirms data breach after unauthorized password changes\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
       "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
@@ -57,6 +57,38 @@
       ]
     },
     {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [
+        "Credential Access"
+      ],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "source": "BleepingComputer",
@@ -109,30 +141,6 @@
       ]
     },
     {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "rce"
-      ]
-    },
-    {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "malware"
-      ]
-    },
-    {
       "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
       "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
       "source": "Dark Reading",
@@ -182,16 +190,6 @@
       ],
       "keywords": [
         "ransomware"
-      ]
-    },
-    {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "source": "Krebs on Security",
-      "severity": "critical",
-      "mitre_tactics": [],
-      "keywords": [
-        "zero-day"
       ]
     }
   ]

@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — November 28, 2026
+# 🛡️ Daily Threat Intel — November 29, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,8 +8,8 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (10): Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware | Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators | Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access
-🟠 HIGH (4): Q-Dir and DesktopOK Windows utilities compromised to push Python RAT | New Boston Scientific data breach exposes personal, medical info | Malwarebytes Antivirus: Get 50% off during Black Friday 2026
+🔴 CRITICAL (8): Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware | Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators | Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access
+🟠 HIGH (6): New Balance Japan suffers breach exposing 3.7 million customer records | Webz.io launches self-service dark web APIs with free monthly credits | College Board confirms data breach after unauthorized password changes
 ⚠️ Review all articles below and patch accordingly.
 
 ---
@@ -84,18 +84,6 @@ Hackers have reportedly breached the US Air Force's Cloud One computing platform
 
 ---
 
-### 🔴 Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)
-
-Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]
-
----
-
 ### 🔴 CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 
 - **Source**: Krebs on Security
@@ -132,14 +120,26 @@ The cybercrime group Qilin has emerged as the world's most active ransomware aff
 
 ---
 
-### 🔴 Microsoft Fixes Nearly 1,100 Security Vulnerabilities
+### 🟠 New Balance Japan suffers breach exposing 3.7 million customer records
 
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
+- **Source**: BleepingComputer
+- **Severity**: HIGH
 - **MITRE Tactics**: —
-- **Keywords**: zero-day
-- **Link**: [https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
 
-Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s
+New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]
+
+---
+
+### 🟠 Webz.io launches self-service dark web APIs with free monthly credits
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
+
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]
 
 ---
