@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — November 29, 2026
+# 🛡️ Daily Threat Intel — November 30, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,138 +8,146 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (8): Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware | Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators | Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access
-🟠 HIGH (6): New Balance Japan suffers breach exposing 3.7 million customer records | Webz.io launches self-service dark web APIs with free monthly credits | College Board confirms data breach after unauthorized password changes
+🔴 CRITICAL (5): Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials | ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks | Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry
+🟠 HIGH (8): New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware | GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps | easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware
+### 🔴 Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: malware, supply chain, trojan
-- **Link**: [https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: vulnerability, credential
+- **Link**: [https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
 
-Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.
+A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.
 
-"Evidence indicates that malicious files were generated not only when users downloaded the programs direc
+The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 
 
 ---
 
-### 🔴 Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
+### 🔴 ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks
 
 - **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html)
-
-Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.
-
-Three of the attacks targeted critical infrastructure operators, and two of those succeeded, 
-
----
-
-### 🔴 Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: zero-day, exploit, vulnerability, remote code execution, rce
-- **Link**: [https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)
-
-Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.
-
-The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.
-
-"I 
-
----
-
-### 🔴 Unpatched Cacti zero-day with public PoC gives remote code execution
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: zero-day, exploit, vulnerability, remote code execution
-- **Link**: [https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)
-
-A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]
-
----
-
-### 🔴 US Air Force cloud platform reportedly hacked in latest federal breach
-
-- **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
-- **Keywords**: breach, rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
+- **Keywords**: rce
+- **Link**: [https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
 
-Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]
+China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.
+
+"The platform and related projects ha
 
 ---
 
-### 🔴 CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
+### 🔴 Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry
 
-- **Source**: Krebs on Security
+- **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
+- **MITRE Tactics**: Execution, Persistence
+- **Keywords**: remote code execution
+- **Link**: [https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
 
-The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers 
+RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.
 
----
-
-### 🔴 Attackers Used Optimizely to A/B Test Malware on Top Websites
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, vulnerability, malware, rce
-- **Link**: [https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
-
-At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw 
+In local testing, the registry's maintainers chained the flaw with a memory 
 
 ---
 
-### 🔴 Who Runs the Ransomware Group Qilin?
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
-
-The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over 
-
----
-
-### 🟠 New Balance Japan suffers breach exposing 3.7 million customer records
+### 🔴 Hackers exploit critical WordPress WP Rocket flaw to breach sites
 
 - **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: breach, exploit, cve-
+- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
 
-New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]
+Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]
 
 ---
 
-### 🟠 Webz.io launches self-service dark web APIs with free monthly credits
+### 🔴 The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights
 
-- **Source**: BleepingComputer
+- **Source**: Dark Reading
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution
+- **Keywords**: rce
+- **Link**: [https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026)
+
+Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.
+
+---
+
+### 🟠 New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Persistence
+- **Keywords**: backdoor
+- **Link**: [https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
+
+Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.
+
+The demonstration, detailed by CertiK, aims to subvert the assumption that tw
+
+---
+
+### 🟠 GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps
+
+- **Source**: The Hacker News
 - **Severity**: HIGH
 - **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
+- **Keywords**: botnet
+- **Link**: [https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
 
-Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]
+A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.
+
+A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platfor
+
+---
+
+### 🟠 easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Credential Access
+- **Keywords**: breach
+- **Link**: [https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
+
+A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.
+
+The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same 
+
+---
+
+### 🟠 ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access, Persistence, Credential Access
+- **Keywords**: breach, exploit, backdoor
+- **Link**: [https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
+
+A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems.
+
+Some of this week's security holes have been a
+
+---
+
+### 🟠 Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Execution
+- **Keywords**: malware
+- **Link**: [https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html)
+
+Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
+
+The findings, detailed by CloudSEK after discovering an ex
 
 ---
