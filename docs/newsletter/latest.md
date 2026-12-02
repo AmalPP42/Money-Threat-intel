@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — November 30, 2026
+# 🛡️ Daily Threat Intel — December 02, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,65 +8,65 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (5): Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials | ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks | Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry
-🟠 HIGH (8): New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware | GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps | easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
+🔴 CRITICAL (9): WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread | Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot | Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
+🟠 HIGH (5): New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners | Fake 2FA and AI apps on Microsoft Store hide backdoors | Canada says AI-driven attack breached its export permit system
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: vulnerability, credential
-- **Link**: [https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
-
-A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.
-
-The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 
-
----
-
-### 🔴 ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks
+### 🔴 WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
+- **Keywords**: vulnerability, malware, rce
+- **Link**: [https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
 
-China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.
+Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.
 
-"The platform and related projects ha
+"A vulnerability in older versions of iOS allows malware to compromise 
 
 ---
 
-### 🔴 Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry
+### 🔴 Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution, Persistence
-- **Keywords**: remote code execution
-- **Link**: [https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
+- **MITRE Tactics**: —
+- **Keywords**: cve-
+- **Link**: [https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
 
-RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.
+AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.
 
-In local testing, the registry's maintainers chained the flaw with a memory 
+The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine 
 
 ---
 
-### 🔴 Hackers exploit critical WordPress WP Rocket flaw to breach sites
+### 🔴 Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
 
-- **Source**: BleepingComputer
+- **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: breach, exploit, cve-
-- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
+- **MITRE Tactics**: Initial Access, Execution, Credential Access
+- **Keywords**: malware, supply chain
+- **Link**: [https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
 
-Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]
+Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.
+
+Software supply chain security company JFrog said today i
+
+---
+
+### 🔴 'React2Keys' Campaign Plunders Org Credentials via React2Shell
+
+- **Source**: Dark Reading
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: exploit, credential
+- **Link**: [https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell](https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell)
+
+An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.
 
 ---
 
@@ -82,72 +82,64 @@ Key takeaways for security teams from the cloud-native community with new open s
 
 ---
 
-### 🟠 New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
+### 🔴 CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Persistence
-- **Keywords**: backdoor
-- **Link**: [https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Impact
+- **Keywords**: ransomware
+- **Link**: [https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
 
-Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.
-
-The demonstration, detailed by CertiK, aims to subvert the assumption that tw
+The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers 
 
 ---
 
-### 🟠 GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps
+### 🔴 Attackers Used Optimizely to A/B Test Malware on Top Websites
 
-- **Source**: The Hacker News
-- **Severity**: HIGH
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, vulnerability, malware, rce
+- **Link**: [https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
+
+At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw 
+
+---
+
+### 🔴 Who Runs the Ransomware Group Qilin?
+
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Impact
+- **Keywords**: ransomware
+- **Link**: [https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
+
+The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over 
+
+---
+
+### 🔴 Microsoft Fixes Nearly 1,100 Security Vulnerabilities
+
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
 - **MITRE Tactics**: —
-- **Keywords**: botnet
-- **Link**: [https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
+- **Keywords**: zero-day
+- **Link**: [https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
 
-A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.
-
-A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platfor
+Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s
 
 ---
 
-### 🟠 easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
+### 🟠 New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Credential Access
-- **Keywords**: breach
-- **Link**: [https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: malware, phishing
+- **Link**: [https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
 
-A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.
+Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.
 
-The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same 
-
----
-
-### 🟠 ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Persistence, Credential Access
-- **Keywords**: breach, exploit, backdoor
-- **Link**: [https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
-
-A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems.
-
-Some of this week's security holes have been a
-
----
-
-### 🟠 Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Execution
-- **Keywords**: malware
-- **Link**: [https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html)
-
-Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
-
-The findings, detailed by CloudSEK after discovering an ex
+According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Pr
 
 ---
