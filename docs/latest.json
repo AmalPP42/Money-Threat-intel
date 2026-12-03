@@ -1,10 +1,52 @@
 {
-  "date": "2026-12-02T04:07:30.562535",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (9): WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread | Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot | Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures\n\ud83d\udfe0 HIGH (5): New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners | Fake 2FA and AI apps on Microsoft Store hide backdoors | Canada says AI-driven attack breached its export permit system\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-03T08:47:43.592376",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (5): Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication | Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction | New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation\n\ud83d\udfe0 HIGH (8): HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access | New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens | Osaic Wealth data breach impacts personal info of 3.3 million people\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit",
+        "vulnerability",
+        "cve-"
+      ]
+    },
+    {
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
+    {
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "exploit",
+        "vulnerability",
+        "cve-",
+        "credential"
+      ]
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
       "source": "The Hacker News",
       "severity": "critical",
       "mitre_tactics": [
@@ -12,74 +54,62 @@
       ],
       "keywords": [
         "vulnerability",
-        "malware",
+        "cve-",
+        "remote code execution",
         "rce"
       ]
     },
     {
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [],
-      "keywords": [
-        "cve-"
-      ]
-    },
-    {
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access",
-        "Execution",
-        "Credential Access"
-      ],
-      "keywords": [
-        "malware",
-        "supply chain"
-      ]
-    },
-    {
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
       "source": "The Hacker News",
       "severity": "high",
       "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "malware"
+      ]
+    },
+    {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "severity": "medium",
+      "mitre_tactics": [
         "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "credential"
+      ]
+    },
+    {
+      "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
+      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [
         "Execution"
       ],
       "keywords": [
         "malware",
-        "phishing"
+        "trojan"
       ]
     },
     {
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "source": "BleepingComputer",
-      "severity": "medium",
-      "mitre_tactics": [],
-      "keywords": [
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Persistence"
-      ],
-      "keywords": [
-        "backdoor"
-      ]
-    },
-    {
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
@@ -88,8 +118,8 @@
       ]
     },
     {
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
@@ -98,8 +128,8 @@
       ]
     },
     {
-      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
       "source": "Dark Reading",
       "severity": "high",
       "mitre_tactics": [
@@ -110,29 +140,33 @@
       ]
     },
     {
-      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-      "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
       "source": "Dark Reading",
       "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access",
-        "Credential Access"
-      ],
+      "mitre_tactics": [],
       "keywords": [
-        "exploit",
-        "credential"
+        "apt"
       ]
     },
     {
-      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-      "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
       "source": "Dark Reading",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
+      "severity": "medium",
+      "mitre_tactics": [],
       "keywords": [
-        "rce"
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
       ]
     },
     {
@@ -145,44 +179,6 @@
       ],
       "keywords": [
         "ransomware"
-      ]
-    },
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "source": "Krebs on Security",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access",
-        "Execution"
-      ],
-      "keywords": [
-        "exploit",
-        "vulnerability",
-        "malware",
-        "rce"
-      ]
-    },
-    {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "source": "Krebs on Security",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Impact"
-      ],
-      "keywords": [
-        "ransomware"
-      ]
-    },
-    {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "source": "Krebs on Security",
-      "severity": "critical",
-      "mitre_tactics": [],
-      "keywords": [
-        "zero-day"
       ]
     }
   ]

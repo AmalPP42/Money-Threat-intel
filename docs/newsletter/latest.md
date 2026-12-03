@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 02, 2026
+# 🛡️ Daily Threat Intel — December 03, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,77 +8,67 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (9): WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread | Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot | Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
-🟠 HIGH (5): New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners | Fake 2FA and AI apps on Microsoft Store hide backdoors | Canada says AI-driven attack breached its export permit system
+🔴 CRITICAL (5): Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication | Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction | New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
+🟠 HIGH (8): HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access | New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens | Osaic Wealth data breach impacts personal info of 3.3 million people
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
+### 🔴 Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: vulnerability, malware, rce
-- **Link**: [https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
 
-Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.
+JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.
 
-"A vulnerability in older versions of iOS allows malware to compromise 
+The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.
+
+"If expl
 
 ---
 
-### 🔴 Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
+### 🔴 Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction
 
 - **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: cve-
-- **Link**: [https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
-
-AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.
-
-The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine 
-
----
-
-### 🔴 Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution, Credential Access
-- **Keywords**: malware, supply chain
-- **Link**: [https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
-
-Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.
-
-Software supply chain security company JFrog said today i
-
----
-
-### 🔴 'React2Keys' Campaign Plunders Org Credentials via React2Shell
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: exploit, credential
-- **Link**: [https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell](https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell)
-
-An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.
-
----
-
-### 🔴 The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights
-
-- **Source**: Dark Reading
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
 - **Keywords**: rce
-- **Link**: [https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026)
+- **Link**: [https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
 
-Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.
+Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
+
+They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prot
+
+---
+
+### 🔴 New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution
+- **Keywords**: vulnerability, cve-, remote code execution, rce
+- **Link**: [https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+
+The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.
+
+The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4sh
+
+---
+
+### 🔴 Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP
+
+- **Source**: Dark Reading
+- **Severity**: CRITICAL
+- **MITRE Tactics**: —
+- **Keywords**: apt
+- **Link**: [https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp](https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp)
+
+AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.
 
 ---
 
@@ -94,52 +84,66 @@ The chief technology officer and co-founder of ransomwarehelp.com, a six year ol
 
 ---
 
-### 🔴 Attackers Used Optimizely to A/B Test Malware on Top Websites
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, vulnerability, malware, rce
-- **Link**: [https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
-
-At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw 
-
----
-
-### 🔴 Who Runs the Ransomware Group Qilin?
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
-
-The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over 
-
----
-
-### 🔴 Microsoft Fixes Nearly 1,100 Security Vulnerabilities
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: zero-day
-- **Link**: [https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
-
-Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s
-
----
-
-### 🟠 New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners
+### 🟠 HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: malware, phishing
-- **Link**: [https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: exploit, vulnerability, cve-, credential
+- **Link**: [https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
 
-Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.
+Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
 
-According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Pr
+The vulnerabilities are liste
+
+---
+
+### 🟠 New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Execution
+- **Keywords**: malware
+- **Link**: [https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
+
+Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.
+
+Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. to
+
+---
+
+### 🟠 Osaic Wealth data breach impacts personal info of 3.3 million people
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
+
+Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]
+
+---
+
+### 🟠 New TZRat Android malware silently livestreams victims’ screens
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: Execution
+- **Keywords**: malware, trojan
+- **Link**: [https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
+
+A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
+
+---
+
+### 🟠 AI pentest tool used to breach ISP’s Linux servers, steal customer data
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
+
+Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
 
 ---
