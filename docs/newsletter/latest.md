@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 03, 2026
+# 🛡️ Daily Threat Intel — December 04, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,67 +8,89 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (5): Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication | Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction | New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
-🟠 HIGH (8): HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access | New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens | Osaic Wealth data breach impacts personal info of 3.3 million people
+🔴 CRITICAL (7): ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway | U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs | Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
+🟠 HIGH (8): GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers | Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign | Hackers use 820 YouTube videos to spread Roblox-themed malware
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
-
-JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.
-
-The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.
-
-"If expl
-
----
-
-### 🔴 Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction
+### 🔴 ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
 - **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+- **Link**: [https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
 
-Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
+On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.
 
-They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prot
+The opposite happened
 
 ---
 
-### 🔴 New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
+### 🔴 U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: vulnerability, cve-, remote code execution, rce
-- **Link**: [https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+- **MITRE Tactics**: Impact
+- **Keywords**: ransomware
+- **Link**: [https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
 
-The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.
+The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
 
-The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4sh
+As part of the National Cyber Action Plan due to be anno
 
 ---
 
-### 🔴 Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP
+### 🔴 Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
 
-- **Source**: Dark Reading
+- **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: apt
-- **Link**: [https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp](https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp)
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: cve-, credential
+- **Link**: [https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
 
-AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.
+A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
+
+The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user
+
+---
+
+### 🔴 OpenEMR healthcare software bugs exploited for credential theft
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution, Credential Access
+- **Keywords**: exploit, rce, credential
+- **Link**: [https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
+
+Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]
+
+---
+
+### 🔴 Hackers now exploiting critical Veeam flaws patched in August
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
+
+Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]
+
+---
+
+### 🔴 Hackers exploit new Acronis Backup vulnerability in the wild
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
+
+Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]
 
 ---
 
@@ -84,66 +106,40 @@ The chief technology officer and co-founder of ransomwarehelp.com, a six year ol
 
 ---
 
-### 🟠 HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
+### 🟠 GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: exploit, vulnerability, cve-, credential
-- **Link**: [https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
+- **MITRE Tactics**: Persistence
+- **Keywords**: backdoor
+- **Link**: [https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 
-Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
+A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.
 
-The vulnerabilities are liste
+Operation ShadowCloud is the moniker assigned to
 
 ---
 
-### 🟠 New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens
+### 🟠 Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Execution
-- **Keywords**: malware
-- **Link**: [https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 
-Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.
-
-Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. to
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing 
 
 ---
 
-### 🟠 Osaic Wealth data breach impacts personal info of 3.3 million people
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
-
-Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]
-
----
-
-### 🟠 New TZRat Android malware silently livestreams victims’ screens
+### 🟠 Hackers use 820 YouTube videos to spread Roblox-themed malware
 
 - **Source**: BleepingComputer
 - **Severity**: HIGH
 - **MITRE Tactics**: Execution
-- **Keywords**: malware, trojan
-- **Link**: [https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
+- **Keywords**: malware
+- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
 
-A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
-
----
-
-### 🟠 AI pentest tool used to breach ISP’s Linux servers, steal customer data
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
-
-Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
+A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]
 
 ---

@@ -1,12 +1,48 @@
 {
-  "date": "2026-12-03T08:47:43.592376",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (5): Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication | Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction | New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation\n\ud83d\udfe0 HIGH (8): HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access | New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens | Osaic Wealth data breach impacts personal info of 3.3 million people\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-04T15:44:24.341526",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (7): ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway | U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs | Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets\n\ud83d\udfe0 HIGH (8): GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers | Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign | Hackers use 820 YouTube videos to spread Roblox-themed malware\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Persistence"
+      ],
+      "keywords": [
+        "backdoor"
+      ]
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
       "source": "The Hacker News",
       "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "keywords": [
+        "ransomware"
+      ]
+    },
+    {
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "source": "The Hacker News",
+      "severity": "high",
       "mitre_tactics": [
         "Initial Access"
       ],
@@ -17,52 +53,23 @@
       ]
     },
     {
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
       "source": "The Hacker News",
       "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "rce"
-      ]
-    },
-    {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "source": "The Hacker News",
-      "severity": "high",
       "mitre_tactics": [
         "Initial Access",
         "Credential Access"
       ],
       "keywords": [
-        "exploit",
-        "vulnerability",
         "cve-",
         "credential"
       ]
     },
     {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "vulnerability",
-        "cve-",
-        "remote code execution",
-        "rce"
-      ]
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "source": "The Hacker News",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [
         "Execution"
@@ -72,44 +79,36 @@
       ]
     },
     {
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
       "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "breach"
-      ]
-    },
-    {
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "source": "BleepingComputer",
-      "severity": "medium",
+      "severity": "critical",
       "mitre_tactics": [
         "Initial Access",
+        "Execution",
         "Credential Access"
       ],
       "keywords": [
+        "exploit",
+        "rce",
         "credential"
       ]
     },
     {
-      "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
-      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
       "source": "BleepingComputer",
-      "severity": "high",
+      "severity": "critical",
       "mitre_tactics": [
-        "Execution"
+        "Initial Access"
       ],
       "keywords": [
-        "malware",
-        "trojan"
+        "exploit"
       ]
     },
     {
-      "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
@@ -118,11 +117,36 @@
       ]
     },
     {
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit",
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "What We Missed: 1Password Breached Via GitHub Account",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "source": "Dark Reading",
+      "severity": "high",
+      "mitre_tactics": [
+        "Credential Access"
+      ],
       "keywords": [
         "breach"
       ]
@@ -137,26 +161,6 @@
       ],
       "keywords": [
         "malware"
-      ]
-    },
-    {
-      "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-      "source": "Dark Reading",
-      "severity": "critical",
-      "mitre_tactics": [],
-      "keywords": [
-        "apt"
-      ]
-    },
-    {
-      "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-      "source": "Dark Reading",
-      "severity": "medium",
-      "mitre_tactics": [],
-      "keywords": [
-        "vulnerability"
       ]
     },
     {
