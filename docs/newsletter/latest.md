@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 04, 2026
+# 🛡️ Daily Threat Intel — December 05, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,53 +8,52 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (7): ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway | U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs | Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
-🟠 HIGH (8): GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers | Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign | Hackers use 820 YouTube videos to spread Roblox-themed malware
+🔴 CRITICAL (8): Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks | CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation | Critical JetBrains TeamCity flaw exploited to hijack build agents
+🟠 HIGH (7): The State of Cybersecurity in the Age of AI | Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin | GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway
+### 🔴 Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
 
-On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.
+The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
 
-The opposite happened
+The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
+
+
+  CVE-2026-58072
 
 ---
 
-### 🔴 U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs
+### 🔴 CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, cve-
+- **Link**: [https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 
-The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
-
-As part of the National Cyber Action Plan due to be anno
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,
 
 ---
 
-### 🔴 Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
+### 🔴 Critical JetBrains TeamCity flaw exploited to hijack build agents
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: cve-, credential
-- **Link**: [https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
 
-A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
-
-The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user
+Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]
 
 ---
 
@@ -70,30 +69,6 @@ Threat actors began exploiting multiple vulnerabilities in the open-source OpenE
 
 ---
 
-### 🔴 Hackers now exploiting critical Veeam flaws patched in August
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit
-- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
-
-Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]
-
----
-
-### 🔴 Hackers exploit new Acronis Backup vulnerability in the wild
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability
-- **Link**: [https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
-
-Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]
-
----
-
 ### 🔴 CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 
 - **Source**: Krebs on Security
@@ -106,40 +81,68 @@ The chief technology officer and co-founder of ransomwarehelp.com, a six year ol
 
 ---
 
-### 🟠 GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
+### 🔴 Attackers Used Optimizely to A/B Test Malware on Top Websites
+
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, vulnerability, malware, rce
+- **Link**: [https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
+
+At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw 
+
+---
+
+### 🔴 Who Runs the Ransomware Group Qilin?
+
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Impact
+- **Keywords**: ransomware
+- **Link**: [https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
+
+The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over 
+
+---
+
+### 🔴 Microsoft Fixes Nearly 1,100 Security Vulnerabilities
+
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: —
+- **Keywords**: zero-day
+- **Link**: [https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
+
+Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s
+
+---
+
+### 🟠 The State of Cybersecurity in the Age of AI
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+
+Insights and innovations from the companies shaping what comes next
+
+Featuring:
+
+Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods 
+
+---
+
+### 🟠 Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
 - **MITRE Tactics**: Persistence
 - **Keywords**: backdoor
-- **Link**: [https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+- **Link**: [https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 
-A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.
+Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.
 
-Operation ShadowCloud is the moniker assigned to
-
----
-
-### 🟠 Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing 
-
----
-
-### 🟠 Hackers use 820 YouTube videos to spread Roblox-themed malware
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: Execution
-- **Keywords**: malware
-- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
-
-A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]
+The plugin, called HiveMind, supports more than 50 commands, according to a detailed techni
 
 ---
