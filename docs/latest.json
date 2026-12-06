@@ -1,7 +1,21 @@
 {
-  "date": "2026-12-05T16:11:13.077377",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (8): Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks | CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation | Critical JetBrains TeamCity flaw exploited to hijack build agents\n\ud83d\udfe0 HIGH (7): The State of Cybersecurity in the Age of AI | Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin | GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-06T16:12:37.531632",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (8): FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure | Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks | CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation\n\ud83d\udfe0 HIGH (7): The State of Cybersecurity in the Age of AI | Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin | Monash IVF data breach exposes fertility, patient data\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution",
+        "Discovery",
+        "Collection"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
     {
       "title": "The State of Cybersecurity in the Age of AI",
       "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
@@ -54,15 +68,27 @@
       ]
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "source": "The Hacker News",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [
-        "Persistence"
+        "Initial Access"
       ],
       "keywords": [
-        "backdoor"
+        "breach",
+        "exploit",
+        "vulnerability"
       ]
     },
     {
@@ -101,34 +127,6 @@
         "exploit",
         "vulnerability",
         "cve-"
-      ]
-    },
-    {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "malware"
-      ]
-    },
-    {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access",
-        "Execution",
-        "Credential Access"
-      ],
-      "keywords": [
-        "exploit",
-        "rce",
-        "credential"
       ]
     },
     {

@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 05, 2026
+# 🛡️ Daily Threat Intel — December 06, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,13 +8,27 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (8): Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks | CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation | Critical JetBrains TeamCity flaw exploited to hijack build agents
-🟠 HIGH (7): The State of Cybersecurity in the Age of AI | Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin | GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
+🔴 CRITICAL (8): FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure | Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks | CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+🟠 HIGH (7): The State of Cybersecurity in the Age of AI | Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin | Monash IVF data breach exposes fertility, patient data
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
+
+### 🔴 FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution, Discovery, Collection
+- **Keywords**: rce
+- **Link**: [https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
+
+Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+
+The campaigns have been running since at least October. The tools auto
+
+---
 
 ### 🔴 Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
 
@@ -54,18 +68,6 @@ The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added
 - **Link**: [https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
 
 Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]
-
----
-
-### 🔴 OpenEMR healthcare software bugs exploited for credential theft
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution, Credential Access
-- **Keywords**: exploit, rce, credential
-- **Link**: [https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
-
-Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]
 
 ---
 
