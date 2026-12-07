@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 06, 2026
+# 🛡️ Daily Threat Intel — December 07, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,143 +8,144 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (8): FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure | Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks | CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
-🟠 HIGH (7): The State of Cybersecurity in the Age of AI | Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin | Monash IVF data breach exposes fertility, patient data
+🔴 CRITICAL (7): ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More | TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution | New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
+🟠 HIGH (8): AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets | The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It | Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
+### 🔴 ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution, Discovery, Collection
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: 0-day, exploit
+- **Link**: [https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
 
-Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.
 
-The campaigns have been running since at least October. The tools auto
+What's worth paying atte
 
 ---
 
-### 🔴 Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
+### 🔴 TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, vulnerability, cve-, remote code execution
+- **Link**: [https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+
+TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.
+
+The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.
+
+"Suc
+
+---
+
+### 🔴 New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
+
+Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
+
+A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other int
+
+---
+
+### 🔴 Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
 - **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+- **Link**: [https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
 
-The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
+Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.
 
-The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
-
-
-  CVE-2026-58072
+The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authe
 
 ---
 
-### 🔴 CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+### 🔴 TeamViewer urges customers to patch max severity RCE chain
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, cve-
-- **Link**: [https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+- **MITRE Tactics**: Execution
+- **Keywords**: rce
+- **Link**: [https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/)
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,
+Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]
 
 ---
 
-### 🔴 Critical JetBrains TeamCity flaw exploited to hijack build agents
+### 🔴 Microsoft warns of Exchange Server zero-day exploited in attacks
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
+- **Keywords**: zero-day, exploit
+- **Link**: [https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/)
 
-Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]
-
----
-
-### 🔴 CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
-
-The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers 
+On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]
 
 ---
 
-### 🔴 Attackers Used Optimizely to A/B Test Malware on Top Websites
+### 🔴 Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw
 
-- **Source**: Krebs on Security
+- **Source**: Dark Reading
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, vulnerability, malware, rce
-- **Link**: [https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, exploit, vulnerability
+- **Link**: [https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day](https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day)
 
-At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw 
+An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.
 
 ---
 
-### 🔴 Who Runs the Ransomware Group Qilin?
+### 🟠 AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
 
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
-
-The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over 
-
----
-
-### 🔴 Microsoft Fixes Nearly 1,100 Security Vulnerabilities
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
+- **Source**: The Hacker News
+- **Severity**: HIGH
 - **MITRE Tactics**: —
-- **Keywords**: zero-day
-- **Link**: [https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/](https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/)
+- **Keywords**: breach
+- **Link**: [https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
 
-Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s
+An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last."
+
+According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack
 
 ---
 
-### 🟠 The State of Cybersecurity in the Age of AI
+### 🟠 The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
 - **MITRE Tactics**: Initial Access
 - **Keywords**: exploit
-- **Link**: [https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+- **Link**: [https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
 
-Insights and innovations from the companies shaping what comes next
+Attackers using AI only have to change one thing to beat a single-stage detection.
 
-Featuring:
-
-Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods 
+An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts t
 
 ---
 
-### 🟠 Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin
+### 🟠 Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Persistence
-- **Keywords**: backdoor
-- **Link**: [https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+- **MITRE Tactics**: Initial Access, Persistence
+- **Keywords**: phishing, backdoor
+- **Link**: [https://thehackernews.com/2026/12/patchwork-hackers-target-123.html](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
 
-Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.
-
-The plugin, called HiveMind, supports more than 50 commands, according to a detailed techni
+Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.
 
 ---
