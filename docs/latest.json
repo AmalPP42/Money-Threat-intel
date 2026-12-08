@@ -1,182 +1,61 @@
 {
-  "date": "2026-12-07T20:36:34.603501",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (7): \u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More | TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution | New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available\n\ud83d\udfe0 HIGH (8): AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets | The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It | Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-08T19:23:19.971285",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (6): 5 AI Attacks of 2026: What to Test on Your Website Now | Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days | When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks\n\ud83d\udfe0 HIGH (5): New macOS malware hides remote access behind virtual display | Nestl\u00e9 investigates cyberattack claimed by two hacking groups | Australia Post discloses data breach affecting 5 million customers\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
       "source": "The Hacker News",
-      "severity": "high",
-      "mitre_tactics": [],
+      "severity": "medium",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
       "keywords": [
-        "breach"
+        "credential"
       ]
     },
     {
-      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
       "source": "The Hacker News",
       "severity": "critical",
       "mitre_tactics": [
-        "Initial Access"
+        "Initial Access",
+        "Execution"
       ],
       "keywords": [
         "0-day",
-        "exploit"
-      ]
-    },
-    {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "source": "The Hacker News",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit"
-      ]
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access",
-        "Execution"
-      ],
-      "keywords": [
         "exploit",
-        "vulnerability",
-        "cve-",
-        "remote code execution"
-      ]
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "source": "The Hacker News",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access",
-        "Persistence"
-      ],
-      "keywords": [
-        "phishing",
-        "backdoor"
-      ]
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "zero-day",
-        "exploit",
-        "vulnerability",
-        "cve-"
-      ]
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit",
-        "vulnerability",
-        "cve-"
-      ]
-    },
-    {
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access",
-        "Credential Access"
-      ],
-      "keywords": [
-        "breach",
-        "credential"
-      ]
-    },
-    {
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access",
-        "Execution",
-        "Credential Access"
-      ],
-      "keywords": [
-        "exploit",
-        "malware",
-        "credential"
-      ]
-    },
-    {
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "breach"
-      ]
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
         "rce"
       ]
     },
     {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "source": "BleepingComputer",
-      "severity": "high",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "severity": "medium",
       "mitre_tactics": [],
       "keywords": [
-        "breach"
+        "cve-"
       ]
     },
     {
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "severity": "high",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "severity": "medium",
       "mitre_tactics": [
         "Initial Access",
         "Credential Access"
       ],
       "keywords": [
-        "exploit",
-        "vulnerability",
-        "cve-",
         "credential"
       ]
     },
     {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
       "source": "BleepingComputer",
       "severity": "critical",
       "mitre_tactics": [
@@ -185,6 +64,106 @@
       "keywords": [
         "zero-day",
         "exploit"
+      ]
+    },
+    {
+      "title": "New macOS malware hides remote access behind virtual display",
+      "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "malware"
+      ]
+    },
+    {
+      "title": "Nestl\u00e9 investigates cyberattack claimed by two hacking groups",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "zero-day",
+        "exploit"
+      ]
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit"
+      ]
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "source": "Dark Reading",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "botnet"
+      ]
+    },
+    {
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "source": "Dark Reading",
+      "severity": "critical",
+      "mitre_tactics": [],
+      "keywords": [
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "source": "Dark Reading",
+      "severity": "medium",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "credential"
       ]
     },
     {
