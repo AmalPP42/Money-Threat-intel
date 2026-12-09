@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 08, 2026
+# 🛡️ Daily Threat Intel — December 09, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,135 +8,140 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (6): 5 AI Attacks of 2026: What to Test on Your Website Now | Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days | When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks
-🟠 HIGH (5): New macOS malware hides remote access behind virtual display | Nestlé investigates cyberattack claimed by two hacking groups | Australia Post discloses data breach affecting 5 million customers
+🔴 CRITICAL (9): Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root | Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure | Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts
+🟠 HIGH (5): New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs | The Top 5 Predictions for AI Penetration Testing in 2027 | Bare metal host Latitude.sh breach led to customer server hacks
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 5 AI Attacks of 2026: What to Test on Your Website Now
+### 🔴 Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution
+- **Keywords**: vulnerability, rce
+- **Link**: [https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
+
+Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
+
+The escape worked in gVisor's default configu
+
+---
+
+### 🔴 Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: 0-day, exploit, rce
-- **Link**: [https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html](https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html)
+- **Keywords**: exploit, vulnerability, cve-, remote code execution
+- **Link**: [https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
 
-TL;DR
+A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.
 
-
-  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.
-  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.
-  See what
+The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micr
 
 ---
 
-### 🔴 Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+### 🔴 Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: rce, supply chain
+- **Link**: [https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
+
+Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.
+
+"The attackers did not modify plug
+
+---
+
+### 🔴 IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution
+- **Keywords**: rce
+- **Link**: [https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
+
+A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.
+
+Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, 
+
+---
+
+### 🔴 Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit
-- **Link**: [https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)
+- **MITRE Tactics**: Execution
+- **Keywords**: vulnerability, cve-, remote code execution, rce
+- **Link**: [https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
 
-Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]
+A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]
 
 ---
 
-### 🔴 When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks
+### 🔴 Emperador ransomware uses new SystemKiller tool to disable security
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit
-- **Link**: [https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/](https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/)
+- **MITRE Tactics**: Impact
+- **Keywords**: ransomware
+- **Link**: [https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
 
-Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]
+A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]
 
 ---
 
-### 🔴 CISA orders feds to mitigate exploited Exchange flaw by Thursday
+### 🔴 Ivanti warns of max-severity ITSM remote code execution flaw
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit
-- **Link**: [https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/)
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, remote code execution
+- **Link**: [https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/)
 
-The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]
+​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
 
 ---
 
-### 🔴 CISA Adds Critical Azure API Flaw to KEV Catalog
+### 🔴 Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
 
 - **Source**: Dark Reading
 - **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: vulnerability
-- **Link**: [https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog](https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, exploit
+- **Link**: [https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)
 
-Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.
+December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;
 
 ---
 
-### 🔴 Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw
+### 🔴 Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
 
-- **Source**: Dark Reading
+- **Source**: Krebs on Security
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit, vulnerability
-- **Link**: [https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day](https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day)
+- **Keywords**: zero-day, exploit
+- **Link**: [https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 
-An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.
+Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v
 
 ---
 
-### 🟠 New macOS malware hides remote access behind virtual display
+### 🟠 New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs
 
-- **Source**: BleepingComputer
+- **Source**: The Hacker News
 - **Severity**: HIGH
 - **MITRE Tactics**: Execution
 - **Keywords**: malware
-- **Link**: [https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/)
+- **Link**: [https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
 
-A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]
+Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.
 
----
-
-### 🟠 Nestlé investigates cyberattack claimed by two hacking groups
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)
-
-Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]
-
----
-
-### 🟠 Australia Post discloses data breach affecting 5 million customers
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
-
-Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]
-
----
-
-### 🟠 Woolworths shuts down website, online shopping after new breach
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/)
-
-Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]
+The malware has
 
 ---
