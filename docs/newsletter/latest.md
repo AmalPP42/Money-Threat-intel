@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 09, 2026
+# 🛡️ Daily Threat Intel — December 10, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,140 +8,146 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (9): Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root | Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure | Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts
-🟠 HIGH (5): New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs | The Top 5 Predictions for AI Penetration Testing in 2027 | Bare metal host Latitude.sh breach led to customer server hacks
+🔴 CRITICAL (8): Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation | Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls | ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories
+🟠 HIGH (6): Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace | New Palo Alto Networks PAN-OS flaw actively targeted in attacks | New TurnTag ICS malware changed settings in attacks on water utilities
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
+### 🔴 Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
 
 - **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: vulnerability, rce
-- **Link**: [https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
-
-Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
-
-The escape worked in gVisor's default configu
-
----
-
-### 🔴 Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, vulnerability, cve-, remote code execution
-- **Link**: [https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
-
-A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.
-
-The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micr
-
----
-
-### 🔴 Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: rce, supply chain
-- **Link**: [https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
-
-Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.
-
-"The attackers did not modify plug
-
----
-
-### 🔴 IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
-
-A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.
-
-Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, 
-
----
-
-### 🔴 Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: vulnerability, cve-, remote code execution, rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
-
-A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]
-
----
-
-### 🔴 Emperador ransomware uses new SystemKiller tool to disable security
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
-
-A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]
-
----
-
-### 🔴 Ivanti warns of max-severity ITSM remote code execution flaw
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, remote code execution
-- **Link**: [https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/)
-
-​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
-
----
-
-### 🔴 Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
-
-- **Source**: Dark Reading
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit
-- **Link**: [https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
 
-December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;
+A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
+
+Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
+
+"An improper authe
 
 ---
 
-### 🔴 Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+### 🔴 Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
 
-- **Source**: Krebs on Security
+- **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit
-- **Link**: [https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
 
-Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v
+Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
+
+"An improper validation vulnerabi
 
 ---
 
-### 🟠 New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs
+### 🔴 ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution, Persistence
+- **Keywords**: malware, backdoor, rce
+- **Link**: [https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html)
+
+How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.
+
+There’s also a strange gap between what attackers are alr
+
+---
+
+### 🔴 Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
+
+A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.
+
+The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues
+
+---
+
+### 🔴 Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: —
+- **Keywords**: apt
+- **Link**: [https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
+
+Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.
+
+"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run d
+
+---
+
+### 🔴 Exposed ransomware server reveals 238 compromised FortiGate firewalls
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Credential Access, Impact
+- **Keywords**: ransomware, breach, credential
+- **Link**: [https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
+
+An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]
+
+---
+
+### 🔴 Microsoft releases emergency patch for new IIS zero-day exploited in attacks
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, exploit, vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
+
+Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]
+
+---
+
+### 🔴 Fortinet warns of critical FortiManager flaw exploited in attacks
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/)
+
+Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]
+
+---
+
+### 🟠 Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Execution
-- **Keywords**: malware
-- **Link**: [https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
 
-Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.
+Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.
 
-The malware has
+His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for 
+
+---
+
+### 🟠 New Palo Alto Networks PAN-OS flaw actively targeted in attacks
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/)
+
+Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]
 
 ---
