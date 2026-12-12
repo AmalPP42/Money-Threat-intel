@@ -8,13 +8,27 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (10): Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data | GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories | SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
-🟠 HIGH (5): Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers | Ryanair data breach at payment provider impacts 500,000 passengers | GitHub says hackers breached 4,300 internal repos in May incident
+🔴 CRITICAL (7): Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory | Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data | GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
+🟠 HIGH (6): HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline | Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers | EVE Online data breach exposes players' real-world identities
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
+
+### 🔴 Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution, Persistence
+- **Keywords**: backdoor, rce
+- **Link**: [https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
+
+Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+
+Because the code arrives from the operators, the backdoor's beh
+
+---
 
 ### 🔴 Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
 
@@ -44,31 +58,15 @@ Affected customers were notified yesterday, when the Microsoft-owned developer
 
 ---
 
-### 🔴 SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
+### 🔴 AI-powered cyberattacks can be disrupted by Tetris, Breakout
 
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, 0-day, exploit
-- **Link**: [https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
-
-A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.
-
-That's according to new findings from Google Threat Intelligence Group (GTIG) an
-
----
-
-### 🔴 Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass
-
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
 - **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)
+- **Link**: [https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
 
-Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.
-
-"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by
+AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
 
 ---
 
@@ -81,18 +79,6 @@ Citrix has published security updates to address multiple security flaws in cust
 - **Link**: [https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
 
 Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]
-
----
-
-### 🔴 Police seize Chaos ransomware sites, confirm link to BlackSuit
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
-
-In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]
 
 ---
 
@@ -120,26 +106,44 @@ The critical flaw impacting Microsoft Internet Information Services (IIS) has be
 
 ---
 
-### 🔴 Sharing Isn't Caring: Break One System, Chill a Whole Industry
+### 🟠 HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
 
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: supply chain
-- **Link**: [https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk](https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk)
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Credential Access
+- **Keywords**: breach
+- **Link**: [https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
 
-Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.
+A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
+
+HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported un
 
 ---
 
-### 🔴 Emperador Ransomware Attack Spills From One Company to Another
+### 🟠 Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
 
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Credential Access, Impact
-- **Keywords**: ransomware, credential
-- **Link**: [https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
 
-The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.
+Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
+
+The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.
+
+The vulnerability is a high-severi
+
+---
+
+### 🟠 EVE Online data breach exposes players' real-world identities
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
+
+Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
 
 ---
