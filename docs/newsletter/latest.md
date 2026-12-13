@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 12, 2026
+# 🛡️ Daily Threat Intel — December 13, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,7 +8,7 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (7): Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory | Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data | GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
+🔴 CRITICAL (6): Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory | Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data | AI-powered cyberattacks can be disrupted by Tetris, Breakout
 🟠 HIGH (6): HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline | Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers | EVE Online data breach exposes players' real-world identities
 ⚠️ Review all articles below and patch accordingly.
 
@@ -41,20 +41,6 @@ Because the code arrives from the operators, the backdoor's beh
 Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
 
 The vulnerability in question is CVE-2026-140097
-
----
-
-### 🔴 GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: breach, supply chain
-- **Link**: [https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
-
-The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.
-
-Affected customers were notified yesterday, when the Microsoft-owned developer
 
 ---
 
@@ -145,5 +131,17 @@ The vulnerability is a high-severi
 - **Link**: [https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
 
 Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
+
+---
+
+### 🟠 Ryanair data breach at payment provider impacts 500,000 passengers
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
+
+Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]
 
 ---

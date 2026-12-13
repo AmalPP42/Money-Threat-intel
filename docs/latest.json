@@ -1,7 +1,19 @@
 {
-  "date": "2026-12-12T22:57:47.243888",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (7): Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory | Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data | GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories\n\ud83d\udfe0 HIGH (6): HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline | Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers | EVE Online data breach exposes players' real-world identities\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-13T22:41:31.960556",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (6): Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory | Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data | AI-powered cyberattacks can be disrupted by Tetris, Breakout\n\ud83d\udfe0 HIGH (6): HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline | Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers | EVE Online data breach exposes players' real-world identities\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "severity": "medium",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "phishing"
+      ]
+    },
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
       "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
@@ -67,19 +79,6 @@
         "exploit",
         "vulnerability",
         "cve-"
-      ]
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "breach",
-        "supply chain"
       ]
     },
     {
