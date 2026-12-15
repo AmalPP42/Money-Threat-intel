@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 13, 2026
+# 🛡️ Daily Threat Intel — December 15, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,140 +8,142 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (6): Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory | Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data | AI-powered cyberattacks can be disrupted by Tetris, Breakout
-🟠 HIGH (6): HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline | Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers | EVE Online data breach exposes players' real-world identities
+🔴 CRITICAL (7): Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown | ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More | Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
+🟠 HIGH (7): Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS | Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows | Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+### 🔴 Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution, Persistence
-- **Keywords**: backdoor, rce
-- **Link**: [https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
+- **MITRE Tactics**: Execution, Impact
+- **Keywords**: ransomware, rce
+- **Link**: [https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
 
-Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.
 
-Because the code arrives from the operators, the backdoor's beh
+The effort, carried out on December 9, 2026, al
 
 ---
 
-### 🔴 Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
+### 🔴 ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: —
+- **Keywords**: 0-day
+- **Link**: [https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
+
+A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.
+
+Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had b
+
+---
+
+### 🔴 Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
+- **Keywords**: zero-day, exploit
+- **Link**: [https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
 
-Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
+Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.
 
-The vulnerability in question is CVE-2026-140097
-
----
-
-### 🔴 AI-powered cyberattacks can be disrupted by Tetris, Breakout
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
-
-AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
+The company confirms it worked with I
 
 ---
 
-### 🔴 Unpatched critical orjson Python library flaws allow code execution
+### 🔴 Critical Python fastcore flaw unpatched 5 months after disclosure
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: exploit
-- **Link**: [https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
+- **Keywords**: exploit, vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
 
-Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]
+A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]
 
 ---
 
-### 🔴 International Police Take Down Chaos Ransomware, Arrest 4
+### 🔴 Akira ransomware disrupted in global takedown of 300 servers, domains
 
-- **Source**: Dark Reading
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution, Impact
+- **Keywords**: ransomware, rce
+- **Link**: [https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
+
+An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]
+
+---
+
+### 🔴 Backup is now a security control: Building the 2027 MSP stack
+
+- **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Impact
 - **Keywords**: ransomware
-- **Link**: [https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
+- **Link**: [https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
 
-It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.
+Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]
 
 ---
 
-### 🔴 NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys
+### 🔴 US Government Agencies Hit by AI-Driven NemesIIS Attacks
 
 - **Source**: Dark Reading
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit
-- **Link**: [https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
+- **MITRE Tactics**: —
+- **Keywords**: vulnerability
+- **Link**: [https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)
 
-The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.
+The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.
 
 ---
 
-### 🟠 HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+### 🟠 Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Credential Access
-- **Keywords**: breach
-- **Link**: [https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+- **MITRE Tactics**: Execution
+- **Keywords**: malware
+- **Link**: [https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
 
-A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
+Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.
 
-HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported un
+"Zotero-mcp-server" is a Python package that allows AI assistants to directly interact with Zotero,
 
 ---
 
-### 🟠 Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+### 🟠 Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Execution
+- **Keywords**: malware
+- **Link**: [https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
+
+Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.
+
+The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether
+
+---
+
+### 🟠 Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
 - **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
+- **Keywords**: breach, exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
 
-Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
+Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.
 
-The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.
-
-The vulnerability is a high-severi
-
----
-
-### 🟠 EVE Online data breach exposes players' real-world identities
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
-
-Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
-
----
-
-### 🟠 Ryanair data breach at payment provider impacts 500,000 passengers
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
-
-Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]
+"In light of the re
 
 ---
