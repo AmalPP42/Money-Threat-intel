@@ -8,103 +8,73 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (8): Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs | Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses | Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
-🟠 HIGH (2): AI-powered attack hijacked DEUTZ SerDia updates to push infostealer | Trend Micro discloses data breach after NemesIIS attacks
+🔴 CRITICAL (8): GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images | CISA warns of critical VMware vCenter Server flaw exploited in attacks | CISA: Ransomware gangs now exploiting VMware auth bypass flaw
+🟠 HIGH (5): Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself | Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens | New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+### 🔴 GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: supply chain, credential
-- **Link**: [https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
 
-Cybersecurity researchers have identified a software supply chain attack targeting the "bex-co/bex" repository to exfiltrate secrets through GitHub Actions build logs.
+GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
 
-The malicious commits made to the repository "plant credential-harvesting hooks in four continuous integration (CI) scripts and pat
+The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 be
 
 ---
 
-### 🔴 Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
+### 🔴 CISA warns of critical VMware vCenter Server flaw exploited in attacks
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: apt
-- **Link**: [https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html](https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
 
-Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.
-
-The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a ne
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]
 
 ---
 
-### 🔴 Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+### 🔴 CISA: Ransomware gangs now exploiting VMware auth bypass flaw
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, vulnerability, cve-, rce
-- **Link**: [https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
+- **MITRE Tactics**: Initial Access, Impact
+- **Keywords**: ransomware, exploit
+- **Link**: [https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/)
 
-An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.
-
-The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication co
+Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]
 
 ---
 
-### 🔴 Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: breach, exploit, cve-, remote code execution, rce
-- **Link**: [https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
-
-Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.
-
-The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remot
-
----
-
-### 🔴 Hackers breach Redsys payment gateway, 500,000 credit cards exposed
+### 🔴 Insurance giant MetLife discloses breach of groups benefits portals
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
 - **Keywords**: breach, rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
+- **Link**: [https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/)
 
-Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]
+MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
 
 ---
 
-### 🔴 Woolworths reports $180 million sales loss after cyberattacks
+### 🔴 LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny
 
-- **Source**: BleepingComputer
+- **Source**: Dark Reading
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
 - **Keywords**: rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/)
+- **Link**: [https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses](https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses)
 
-Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]
-
----
-
-### 🔴 Hackers automate NemesIIS exploitation with self-spreading malware
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, vulnerability, malware, cve-
-- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
-
-New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]
+Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.
 
 ---
 
@@ -120,26 +90,54 @@ The cybersecurity firm that helped curb the WannaCry ransomware attacks was behi
 
 ---
 
-### 🟠 AI-powered attack hijacked DEUTZ SerDia updates to push infostealer
+### 🔴 Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain
 
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: Execution
-- **Keywords**: malware
-- **Link**: [https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/)
+- **Source**: Dark Reading
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution, Credential Access
+- **Keywords**: malware, supply chain, credential
+- **Link**: [https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)
 
-Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]
+Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.
 
 ---
 
-### 🟠 Trend Micro discloses data breach after NemesIIS attacks
+### 🔴 Self-Spreading NemesIIS Worm Targeting Vulnerable Servers
 
-- **Source**: BleepingComputer
+- **Source**: Dark Reading
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers)
+
+AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.
+
+---
+
+### 🟠 Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
+
+- **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: breach, exploit, vulnerability, credential
-- **Link**: [https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
+- **MITRE Tactics**: Execution, Persistence
+- **Keywords**: malware, backdoor
+- **Link**: [https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
 
-Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]
+Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.
+
+The agency said it sends commands to the malware itself, 
+
+---
+
+### 🟠 Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://thehackernews.com/2026/12/hackers-breach-julia-programming.html](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
+
+Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.
+
+The access issue has been mitigated, and the maintainers do not beli
 
 ---
