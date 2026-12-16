@@ -1,59 +1,62 @@
 {
-  "date": "2026-12-15T03:19:59.170014",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (7): Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown | \u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More | Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks\n\ud83d\udfe0 HIGH (7): Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS | Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows | Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-16T02:51:05.960074",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (8): Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs | Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses | Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack\n\ud83d\udfe0 HIGH (2): AI-powered attack hijacked DEUTZ SerDia updates to push infostealer | Trend Micro discloses data breach after NemesIIS attacks\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
-      "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
       "source": "The Hacker News",
       "severity": "critical",
       "mitre_tactics": [
-        "Execution",
-        "Impact"
+        "Initial Access",
+        "Credential Access"
       ],
       "keywords": [
-        "ransomware",
-        "rce"
+        "supply chain",
+        "credential"
       ]
     },
     {
-      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
       "source": "The Hacker News",
       "severity": "critical",
       "mitre_tactics": [],
       "keywords": [
-        "0-day"
+        "apt"
       ]
     },
     {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
       "source": "The Hacker News",
-      "severity": "critical",
+      "severity": "medium",
       "mitre_tactics": [
         "Initial Access"
       ],
       "keywords": [
-        "zero-day",
-        "exploit"
+        "phishing"
       ]
     },
     {
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
       "source": "The Hacker News",
-      "severity": "high",
+      "severity": "critical",
       "mitre_tactics": [
+        "Initial Access",
         "Execution"
       ],
       "keywords": [
-        "malware"
+        "exploit",
+        "vulnerability",
+        "cve-",
+        "rce"
       ]
     },
     {
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
       "source": "The Hacker News",
       "severity": "medium",
       "mitre_tactics": [
@@ -65,9 +68,52 @@
       ]
     },
     {
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
       "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access",
+        "Execution"
+      ],
+      "keywords": [
+        "breach",
+        "exploit",
+        "cve-",
+        "remote code execution",
+        "rce"
+      ]
+    },
+    {
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "source": "The Hacker News",
+      "severity": "medium",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "credential"
+      ]
+    },
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "breach",
+        "rce"
+      ]
+    },
+    {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [
         "Execution"
@@ -77,119 +123,86 @@
       ]
     },
     {
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "source": "The Hacker News",
-      "severity": "high",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "source": "BleepingComputer",
+      "severity": "medium",
       "mitre_tactics": [
         "Initial Access"
+      ],
+      "keywords": [
+        "phishing"
+      ]
+    },
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
       ],
       "keywords": [
         "breach",
         "exploit",
         "vulnerability",
-        "cve-"
+        "credential"
       ]
     },
     {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
       "source": "BleepingComputer",
-      "severity": "high",
+      "severity": "medium",
       "mitre_tactics": [
-        "Persistence"
+        "Initial Access",
+        "Credential Access"
       ],
       "keywords": [
-        "backdoor"
+        "credential"
       ]
     },
     {
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
       "source": "BleepingComputer",
-      "severity": "high",
+      "severity": "critical",
       "mitre_tactics": [
         "Execution"
       ],
       "keywords": [
-        "malware"
-      ]
-    },
-    {
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit",
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution",
-        "Impact"
-      ],
-      "keywords": [
-        "ransomware",
         "rce"
       ]
     },
     {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
       "source": "BleepingComputer",
       "severity": "critical",
-      "mitre_tactics": [
-        "Impact"
-      ],
-      "keywords": [
-        "ransomware"
-      ]
-    },
-    {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit",
-        "phishing"
-      ]
-    },
-    {
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "source": "Dark Reading",
-      "severity": "critical",
-      "mitre_tactics": [],
-      "keywords": [
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "source": "Dark Reading",
-      "severity": "high",
       "mitre_tactics": [
         "Initial Access",
         "Execution"
       ],
       "keywords": [
         "exploit",
+        "vulnerability",
         "malware",
-        "phishing"
+        "cve-"
+      ]
+    },
+    {
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "source": "Dark Reading",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access",
+        "Impact"
+      ],
+      "keywords": [
+        "ransomware",
+        "exploit"
       ]
     }
   ]

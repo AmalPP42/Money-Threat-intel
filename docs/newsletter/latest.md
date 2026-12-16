@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 15, 2026
+# 🛡️ Daily Threat Intel — December 16, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,142 +8,138 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (7): Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown | ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More | Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
-🟠 HIGH (7): Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS | Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows | Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
+🔴 CRITICAL (8): Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs | Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses | Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+🟠 HIGH (2): AI-powered attack hijacked DEUTZ SerDia updates to push infostealer | Trend Micro discloses data breach after NemesIIS attacks
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
+### 🔴 Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution, Impact
-- **Keywords**: ransomware, rce
-- **Link**: [https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: supply chain, credential
+- **Link**: [https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)
 
-An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.
+Cybersecurity researchers have identified a software supply chain attack targeting the "bex-co/bex" repository to exfiltrate secrets through GitHub Actions build logs.
 
-The effort, carried out on December 9, 2026, al
+The malicious commits made to the repository "plant credential-harvesting hooks in four continuous integration (CI) scripts and pat
 
 ---
 
-### 🔴 ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More
+### 🔴 Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: —
-- **Keywords**: 0-day
-- **Link**: [https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
+- **Keywords**: apt
+- **Link**: [https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html](https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html)
 
-A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.
+Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.
 
-Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had b
+The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a ne
 
 ---
 
-### 🔴 Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
+### 🔴 Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit
-- **Link**: [https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, vulnerability, cve-, rce
+- **Link**: [https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
 
-Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.
+An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.
 
-The company confirms it worked with I
+The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication co
 
 ---
 
-### 🔴 Critical Python fastcore flaw unpatched 5 months after disclosure
+### 🔴 Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: breach, exploit, cve-, remote code execution, rce
+- **Link**: [https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+
+Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.
+
+The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remot
+
+---
+
+### 🔴 Hackers breach Redsys payment gateway, 500,000 credit cards exposed
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability
-- **Link**: [https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
+- **MITRE Tactics**: Execution
+- **Keywords**: breach, rce
+- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
 
-A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]
+Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]
 
 ---
 
-### 🔴 Akira ransomware disrupted in global takedown of 300 servers, domains
+### 🔴 Woolworths reports $180 million sales loss after cyberattacks
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution, Impact
-- **Keywords**: ransomware, rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
+- **MITRE Tactics**: Execution
+- **Keywords**: rce
+- **Link**: [https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/)
 
-An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]
+Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]
 
 ---
 
-### 🔴 Backup is now a security control: Building the 2027 MSP stack
+### 🔴 Hackers automate NemesIIS exploitation with self-spreading malware
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, vulnerability, malware, cve-
+- **Link**: [https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
 
-Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]
+New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]
 
 ---
 
-### 🔴 US Government Agencies Hit by AI-Driven NemesIIS Attacks
+### 🔴 Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem
 
 - **Source**: Dark Reading
 - **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: vulnerability
-- **Link**: [https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)
+- **MITRE Tactics**: Initial Access, Impact
+- **Keywords**: ransomware, exploit
+- **Link**: [https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
 
-The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.
+The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.
 
 ---
 
-### 🟠 Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS
+### 🟠 AI-powered attack hijacked DEUTZ SerDia updates to push infostealer
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: HIGH
 - **MITRE Tactics**: Execution
 - **Keywords**: malware
-- **Link**: [https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
+- **Link**: [https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/)
 
-Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.
-
-"Zotero-mcp-server" is a Python package that allows AI assistants to directly interact with Zotero,
+Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]
 
 ---
 
-### 🟠 Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows
+### 🟠 Trend Micro discloses data breach after NemesIIS attacks
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: HIGH
-- **MITRE Tactics**: Execution
-- **Keywords**: malware
-- **Link**: [https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: breach, exploit, vulnerability, credential
+- **Link**: [https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
 
-Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.
-
-The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether
-
----
-
-### 🟠 Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access
-- **Keywords**: breach, exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
-
-Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.
-
-"In light of the re
+Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]
 
 ---
