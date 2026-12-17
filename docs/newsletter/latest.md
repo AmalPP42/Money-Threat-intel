@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 16, 2026
+# 🛡️ Daily Threat Intel — December 17, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,136 +8,140 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (8): GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images | CISA warns of critical VMware vCenter Server flaw exploited in attacks | CISA: Ransomware gangs now exploiting VMware auth bypass flaw
-🟠 HIGH (5): Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself | Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens | New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
+🔴 CRITICAL (3): Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs | Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data | US Justice Department confirms cyberattack amid AI hacking wave
+🟠 HIGH (10): Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers | When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027 | Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
+### 🔴 Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
+- **Keywords**: exploit
+- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
 
-GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
+Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.
 
-The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 be
+The appliances filter an organization's email. The company has released a patch and said it has "i
 
 ---
 
-### 🔴 CISA warns of critical VMware vCenter Server flaw exploited in attacks
+### 🔴 Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability
+- **Link**: [https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
+
+Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.
+
+The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were release
+
+---
+
+### 🔴 US Justice Department confirms cyberattack amid AI hacking wave
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: exploit
-- **Link**: [https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
+- **Keywords**: breach, exploit, vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]
-
----
-
-### 🔴 CISA: Ransomware gangs now exploiting VMware auth bypass flaw
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Impact
-- **Keywords**: ransomware, exploit
-- **Link**: [https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/)
-
-Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]
+The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
 
 ---
 
-### 🔴 Insurance giant MetLife discloses breach of groups benefits portals
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: breach, rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/)
-
-MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
-
----
-
-### 🔴 LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses](https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses)
-
-Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.
-
----
-
-### 🔴 Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Impact
-- **Keywords**: ransomware, exploit
-- **Link**: [https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
-
-The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.
-
----
-
-### 🔴 Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution, Credential Access
-- **Keywords**: malware, supply chain, credential
-- **Link**: [https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)
-
-Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.
-
----
-
-### 🔴 Self-Spreading NemesIIS Worm Targeting Vulnerable Servers
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit
-- **Link**: [https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers)
-
-AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.
-
----
-
-### 🟠 Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
+### 🟠 Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Execution, Persistence
-- **Keywords**: malware, backdoor
-- **Link**: [https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
+- **MITRE Tactics**: Execution
+- **Keywords**: malware
+- **Link**: [https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
 
-Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.
+Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).
 
-The agency said it sends commands to the malware itself, 
+"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar sa
 
 ---
 
-### 🟠 Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens
+### 🟠 When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
+
+AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp;
+
+On December 9, C
+
+---
+
+### 🟠 Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
 - **MITRE Tactics**: —
 - **Keywords**: breach
-- **Link**: [https://thehackernews.com/2026/12/hackers-breach-julia-programming.html](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
+- **Link**: [https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
 
-Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.
+Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.
 
-The access issue has been mitigated, and the maintainers do not beli
+Files copied from the system's databases are believed to include employees' phone numbers and text communications. The dep
+
+---
+
+### 🟠 TikTok fined $2 bilion in Europe over addictive design
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/)
+
+The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]
+
+---
+
+### 🟠 Microsoft: Windows IIS2Bleed flaw now exploited in attacks
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)
+
+Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]
+
+---
+
+### 🟠 New GhostBroker Android malware uses 133 exploits to root devices
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, malware
+- **Link**: [https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/)
+
+A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]
+
+---
+
+### 🟠 Luxury watchmaker OMEGA discloses data breach impacting customers
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: breach, exploit, vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
+
+Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]
 
 ---
