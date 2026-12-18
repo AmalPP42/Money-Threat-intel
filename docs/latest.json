@@ -1,61 +1,103 @@
 {
-  "date": "2026-12-17T14:02:08.313211",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (3): Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs | Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data | US Justice Department confirms cyberattack amid AI hacking wave\n\ud83d\udfe0 HIGH (10): Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers | When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027 | Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-18T13:42:09.049232",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (6): Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft | Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 | Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution\n\ud83d\udfe0 HIGH (9): Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal | Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "source": "The Hacker News",
-      "severity": "high",
+      "severity": "critical",
       "mitre_tactics": [
         "Execution"
       ],
       "keywords": [
-        "malware"
+        "rce"
       ]
     },
     {
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Persistence"
+      ],
+      "keywords": [
+        "backdoor"
+      ]
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "source": "The Hacker News",
       "severity": "high",
       "mitre_tactics": [
         "Initial Access"
       ],
       "keywords": [
-        "exploit"
+        "exploit",
+        "vulnerability",
+        "cve-"
       ]
     },
     {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access",
+        "Privilege Escalation"
+      ],
+      "keywords": [
+        "exploit",
+        "privilege escalation"
+      ]
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
       "source": "The Hacker News",
       "severity": "critical",
       "mitre_tactics": [
         "Initial Access"
       ],
       "keywords": [
-        "exploit"
+        "exploit",
+        "vulnerability",
+        "cve-"
       ]
     },
     {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "source": "The Hacker News",
-      "severity": "medium",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical",
       "mitre_tactics": [
-        "Initial Access",
-        "Credential Access"
+        "Initial Access"
       ],
       "keywords": [
-        "phishing",
-        "credential"
+        "zero-day",
+        "exploit",
+        "vulnerability"
       ]
     },
     {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "source": "The Hacker News",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
       "keywords": [
@@ -63,131 +105,83 @@
       ]
     },
     {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit",
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "source": "BleepingComputer",
-      "severity": "high",
+      "severity": "critical",
       "mitre_tactics": [],
       "keywords": [
-        "breach"
-      ]
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit"
-      ]
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access",
-        "Execution"
-      ],
-      "keywords": [
-        "exploit",
-        "malware"
-      ]
-    },
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "breach",
-        "exploit",
         "vulnerability"
       ]
     },
     {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "title": "1Password links November security breach to fake job interview",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
       "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "breach",
-        "exploit",
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "breach",
-        "exploit",
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "source": "Dark Reading",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit"
-      ]
-    },
-    {
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "source": "Dark Reading",
       "severity": "high",
       "mitre_tactics": [
         "Execution",
-        "Impact"
+        "Credential Access"
       ],
       "keywords": [
+        "breach",
         "malware"
       ]
     },
     {
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "source": "Dark Reading",
-      "severity": "medium",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "severity": "high",
       "mitre_tactics": [
-        "Initial Access"
+        "Execution",
+        "Persistence"
       ],
       "keywords": [
-        "phishing"
+        "malware",
+        "backdoor"
+      ]
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
       ]
     }
   ]
