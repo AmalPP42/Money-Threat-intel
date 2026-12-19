@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-19T12:59:41.174072",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (8): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft\n\ud83d\udfe0 HIGH (6): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Quest Diagnostics breach exposes health data of 2.45 million patients\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "articles": [
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit"
+      ]
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Persistence"
+      ],
+      "keywords": [
+        "backdoor"
+      ]
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access",
+        "Execution"
+      ],
+      "keywords": [
+        "exploit",
+        "vulnerability",
+        "cve-",
+        "rce"
+      ]
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Persistence"
+      ],
+      "keywords": [
+        "backdoor"
+      ]
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "severity": "medium",
+      "mitre_tactics": [
+        "Credential Access"
+      ],
+      "keywords": [
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "zero-day",
+        "exploit",
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [],
+      "keywords": [
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "source": "Dark Reading",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit"
+      ]
+    },
+    {
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "source": "Dark Reading",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "supply chain"
+      ]
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "Dark Reading",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution",
+        "Credential Access"
+      ],
+      "keywords": [
+        "breach",
+        "rce"
+      ]
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "zero-day",
+        "breach",
+        "exploit"
+      ]
+    }
+  ]
+}

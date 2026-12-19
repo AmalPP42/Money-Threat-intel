@@ -1,7 +1,47 @@
 {
-  "date": "2026-12-18T13:42:09.049232",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (6): Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft | Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 | Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution\n\ud83d\udfe0 HIGH (9): Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal | Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-19T12:59:41.174072",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (8): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft\n\ud83d\udfe0 HIGH (6): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Quest Diagnostics breach exposes health data of 2.45 million patients\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit"
+      ]
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Persistence"
+      ],
+      "keywords": [
+        "backdoor"
+      ]
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access",
+        "Execution"
+      ],
+      "keywords": [
+        "exploit",
+        "vulnerability",
+        "cve-",
+        "rce"
+      ]
+    },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -27,57 +67,25 @@
       ]
     },
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "rce"
-      ]
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "source": "The Hacker News",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
       "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
+      "mitre_tactics": [],
       "keywords": [
-        "exploit",
-        "vulnerability",
-        "cve-"
+        "breach"
       ]
     },
     {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "source": "The Hacker News",
-      "severity": "high",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "severity": "medium",
       "mitre_tactics": [
-        "Initial Access",
-        "Privilege Escalation"
+        "Credential Access"
       ],
       "keywords": [
-        "exploit",
-        "privilege escalation"
-      ]
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit",
-        "vulnerability",
-        "cve-"
+        "vulnerability"
       ]
     },
     {
@@ -115,63 +123,27 @@
       ]
     },
     {
-      "title": "1Password links November security breach to fake job interview",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "source": "Dark Reading",
       "severity": "high",
       "mitre_tactics": [
-        "Execution",
-        "Credential Access"
+        "Initial Access"
       ],
       "keywords": [
-        "breach",
-        "malware"
+        "exploit"
       ]
     },
     {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "breach"
-      ]
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "breach"
-      ]
-    },
-    {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [
-        "Execution",
-        "Persistence"
-      ],
-      "keywords": [
-        "malware",
-        "backdoor"
-      ]
-    },
-    {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "source": "BleepingComputer",
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "source": "Dark Reading",
       "severity": "critical",
       "mitre_tactics": [
-        "Execution"
+        "Initial Access"
       ],
       "keywords": [
-        "rce"
+        "supply chain"
       ]
     },
     {
@@ -182,6 +154,34 @@
       "mitre_tactics": [],
       "keywords": [
         "breach"
+      ]
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "Dark Reading",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution",
+        "Credential Access"
+      ],
+      "keywords": [
+        "breach",
+        "rce"
+      ]
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "zero-day",
+        "breach",
+        "exploit"
       ]
     }
   ]

@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 18, 2026
+# 🛡️ Daily Threat Intel — December 19, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,13 +8,43 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (6): Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft | Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 | Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
-🟠 HIGH (9): Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal | Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
+🔴 CRITICAL (8): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+🟠 HIGH (6): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Quest Diagnostics breach exposes health data of 2.45 million patients
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
+
+### 🔴 New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Persistence
+- **Keywords**: backdoor
+- **Link**: [https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
+
+ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
+
+"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually map
+
+---
+
+### 🔴 Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: exploit, vulnerability, cve-, rce
+- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
+
+Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
+
+The list of exploited vulnerabilities is below -
+
+
+
+---
 
 ### 🔴 Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
 
@@ -27,34 +57,6 @@
 Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.
 
 LiteLLM is an open-source AI gateway 
-
----
-
-### 🔴 Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
-
-The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.
-
-Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rule
-
----
-
-### 🔴 Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
-
-ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
-
-Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable a
 
 ---
 
@@ -82,15 +84,51 @@ SonicWall warned customers that attackers are targeting a critical SMA1000 authe
 
 ---
 
-### 🔴 PHP fixes two critical RCE flaws in Apache mod_php
+### 🔴 Amid Increasing Attacks, Small Businesses Need More Government Support
 
-- **Source**: BleepingComputer
+- **Source**: Dark Reading
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/)
+- **MITRE Tactics**: Initial Access
+- **Keywords**: supply chain
+- **Link**: [https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
 
-The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]
+The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.
+
+---
+
+### 🔴 What We Missed: Chinese Code Found in Air Force's Platform One
+
+- **Source**: Dark Reading
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution, Credential Access
+- **Keywords**: breach, rce
+- **Link**: [https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)
+
+In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.
+
+---
+
+### 🔴 AI Attack Tools are Making Margin Calls on Tech Debt
+
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, breach, exploit
+- **Link**: [https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+
+The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr
+
+---
+
+### 🟠 Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
 
 ---
 
@@ -105,45 +143,5 @@ The PHP development team has released security updates for multiple vulnerabilit
 A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.
 
 It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First sign
-
----
-
-### 🟠 CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The first vulnerabili
-
----
-
-### 🟠 Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Privilege Escalation
-- **Keywords**: exploit, privilege escalation
-- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
-
-Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.
-
-Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on 
-
----
-
-### 🟠 Deloitte data breach exposed info of nearly 390,000 employees
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
-
-Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]
 
 ---
