@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 19, 2026
+# 🛡️ Daily Threat Intel — December 20, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,8 +8,8 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (8): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
-🟠 HIGH (6): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Quest Diagnostics breach exposes health data of 2.45 million patients
+🔴 CRITICAL (7): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+🟠 HIGH (7): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
 ⚠️ Review all articles below and patch accordingly.
 
 ---
@@ -72,18 +72,6 @@ Barracuda Networks has released security patches to fix an Email Security Gatewa
 
 ---
 
-### 🔴 SonicWall warns of critical SMA1000 flaw targeted in attacks
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: vulnerability
-- **Link**: [https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
-
-SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]
-
----
-
 ### 🔴 Amid Increasing Attacks, Small Businesses Need More Government Support
 
 - **Source**: Dark Reading
@@ -143,5 +131,17 @@ The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, add
 A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.
 
 It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First sign
+
+---
+
+### 🟠 Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: Execution
+- **Keywords**: malware
+- **Link**: [https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+
+Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]
 
 ---

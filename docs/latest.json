@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19T12:59:41.174072",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (8): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft\n\ud83d\udfe0 HIGH (6): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Quest Diagnostics breach exposes health data of 2.45 million patients\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-20T13:06:07.910026",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (7): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft\n\ud83d\udfe0 HIGH (7): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
@@ -67,6 +67,28 @@
       ]
     },
     {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "malware"
+      ]
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "source": "BleepingComputer",
@@ -99,26 +121,6 @@
       "keywords": [
         "zero-day",
         "exploit",
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "breach"
-      ]
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [],
-      "keywords": [
         "vulnerability"
       ]
     },
