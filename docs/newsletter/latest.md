@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 20, 2026
+# 🛡️ Daily Threat Intel — December 21, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,140 +8,138 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (7): New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks | Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs | Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
-🟠 HIGH (7): Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers | Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors | Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+🔴 CRITICAL (4): Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer | Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests | Critical Keycloak flaw reportedly exploited to hijack accounts
+🟠 HIGH (9): ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More | Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps | Coinbase data breach exposes customer KYC verification information
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Persistence
-- **Keywords**: backdoor
-- **Link**: [https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
-
-ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
-
-"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually map
-
----
-
-### 🔴 Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
+### 🔴 Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: exploit, vulnerability, cve-, rce
-- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
+- **Keywords**: rce, supply chain
+- **Link**: [https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
 
-Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
+Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.
 
-The list of exploited vulnerabilities is below -
-
-
+The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install cou
 
 ---
 
-### 🔴 Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+### 🔴 Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
 
 - **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution
+- **Keywords**: rce, apt
+- **Link**: [https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+
+Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.
+
+The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script c
+
+---
+
+### 🔴 Critical Keycloak flaw reportedly exploited to hijack accounts
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: exploit, vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
+
+A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]
+
+---
+
+### 🔴 Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks
+
+- **Source**: Dark Reading
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
 - **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
+- **Link**: [https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks](https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks)
 
-Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.
-
-LiteLLM is an open-source AI gateway 
+Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.
 
 ---
 
-### 🔴 New Barracuda ESG vulnerability exploited in zero-day attacks
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit, vulnerability
-- **Link**: [https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
-
-Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]
-
----
-
-### 🔴 Amid Increasing Attacks, Small Businesses Need More Government Support
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: supply chain
-- **Link**: [https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
-
-The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.
-
----
-
-### 🔴 What We Missed: Chinese Code Found in Air Force's Platform One
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution, Credential Access
-- **Keywords**: breach, rce
-- **Link**: [https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)
-
-In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.
-
----
-
-### 🔴 AI Attack Tools are Making Margin Calls on Tech Debt
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, breach, exploit
-- **Link**: [https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-
-The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr
-
----
-
-### 🟠 Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+### 🟠 ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit
-- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
+- **MITRE Tactics**: Execution
+- **Keywords**: breach, malware
+- **Link**: [https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
+Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.
+
+The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software downloa
 
 ---
 
-### 🟠 Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors
+### 🟠 Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps
 
 - **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Persistence
-- **Keywords**: backdoor
-- **Link**: [https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
-
-A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.
-
-It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First sign
-
----
-
-### 🟠 Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
-
-- **Source**: BleepingComputer
 - **Severity**: HIGH
 - **MITRE Tactics**: Execution
 - **Keywords**: malware
-- **Link**: [https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+- **Link**: [https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
 
-Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]
+Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.
+
+The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The 
+
+---
+
+### 🟠 Coinbase data breach exposes customer KYC verification information
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/)
+
+Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]
+
+---
+
+### 🟠 Nestlé data breach exposed information of 1 million accounts
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+
+Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]
+
+---
+
+### 🟠 European railway operator Eurostar discloses data breach
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
+
+Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]
+
+---
+
+### 🟠 Hacker sentenced for Russian-backed attacks on U.S. energy sector
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
+
+A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]
 
 ---
