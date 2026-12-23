@@ -1,77 +1,123 @@
 {
-  "date": "2026-12-22T14:51:11.135427",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (5): Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks | Apple patches MobileBackup zero-day flaw exploited in attacks | AI Auditors Are Training Up to Find Proof of Governance In Action\n\ud83d\udfe0 HIGH (7): Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym | US charges ShinyHunters members with operating BreachForums hacker forum | Yazio data breach exposes personal data of 26.5 million users\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-23T14:42:26.429779",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (5): DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers | Game marketplace itch.io discloses data breach affecting early users | ServiceNow warns of AI Platform zero-day exploited in attacks\n\ud83d\udfe0 HIGH (8): Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "source": "The Hacker News",
+      "severity": "medium",
+      "mitre_tactics": [],
+      "keywords": [
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
       "source": "The Hacker News",
       "severity": "high",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "breach",
+        "credential"
+      ]
+    },
+    {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "exploit"
+      ]
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "source": "The Hacker News",
+      "severity": "medium",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "credential"
+      ]
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "breach",
+        "credential"
+      ]
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "breach",
+        "rce"
+      ]
+    },
+    {
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical",
       "mitre_tactics": [
         "Initial Access"
       ],
       "keywords": [
+        "zero-day",
         "exploit",
         "vulnerability"
       ]
     },
     {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "zero-day",
-        "exploit",
-        "vulnerability",
-        "cve-"
-      ]
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "severity": "medium",
-      "mitre_tactics": [
-        "Initial Access",
-        "Credential Access"
-      ],
-      "keywords": [
-        "credential"
-      ]
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "source": "The Hacker News",
-      "severity": "medium",
-      "mitre_tactics": [
-        "Initial Access",
-        "Credential Access"
-      ],
-      "keywords": [
-        "credential"
-      ]
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "zero-day",
-        "exploit"
-      ]
-    },
-    {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
@@ -80,8 +126,8 @@
       ]
     },
     {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
@@ -90,27 +136,41 @@
       ]
     },
     {
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
       "source": "BleepingComputer",
-      "severity": "medium",
+      "severity": "critical",
       "mitre_tactics": [
         "Initial Access",
+        "Execution",
         "Credential Access"
       ],
       "keywords": [
-        "phishing"
+        "malware",
+        "rce",
+        "credential"
       ]
     },
     {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "source": "Dark Reading",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
       "source": "Dark Reading",
       "severity": "critical",
       "mitre_tactics": [
         "Execution"
       ],
       "keywords": [
+        "remote code execution",
         "rce"
       ]
     },
@@ -124,67 +184,6 @@
       ],
       "keywords": [
         "breach"
-      ]
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "source": "Dark Reading",
-      "severity": "high",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "malware"
-      ]
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "source": "Dark Reading",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "exploit",
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "source": "Dark Reading",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "rce"
-      ]
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "zero-day",
-        "breach",
-        "exploit"
-      ]
-    },
-    {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source": "Krebs on Security",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "botnet"
       ]
     }
   ]
