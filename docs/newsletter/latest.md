@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 23, 2026
+# 🛡️ Daily Threat Intel — December 24, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,140 +8,148 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (5): DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers | Game marketplace itch.io discloses data breach affecting early users | ServiceNow warns of AI Platform zero-day exploited in attacks
-🟠 HIGH (8): Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach | Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets | Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created
+🔴 CRITICAL (7): Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
+🟠 HIGH (7): ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories | New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords | KFC Japan warns of data breach affecting up to 17.45 million customers
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers
+### 🔴 Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, vulnerability, cve-
+- **Link**: [https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
+
+Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.
+
+The three critical-severity security flaws are listed below -
+
+
+  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injectio
+
+---
+
+### 🔴 Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution, Lateral Movement
+- **Keywords**: rce
+- **Link**: [https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
+
+Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
+
+An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, c
+
+---
+
+### 🔴 Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, exploit, cve-
+- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerabilities are listed below -
+
+
+ 
+
+---
+
+### 🔴 Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+- **Keywords**: vulnerability, rce
+- **Link**: [https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
 
-A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.
+Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.
 
-An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve fo
-
----
-
-### 🔴 Game marketplace itch.io discloses data breach affecting early users
-
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: breach, rce
-- **Link**: [https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
-
-Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]
+In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports 
 
 ---
 
-### 🔴 ServiceNow warns of AI Platform zero-day exploited in attacks
+### 🔴 PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit, vulnerability
-- **Link**: [https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
+- **Keywords**: zero-day, exploit
+- **Link**: [https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 
-ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]
+Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
 
 ---
 
-### 🔴 Vercel removes 9,100 malicious AI skills stealing Windows credentials
+### 🔴 MongoDB warns of critical flaw enabling admin password resets
+
+- **Source**: BleepingComputer
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Credential Access
+- **Keywords**: vulnerability
+- **Link**: [https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
+
+MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]
+
+---
+
+### 🔴 W3C resets all account passwords after hackers breach its systems
 
 - **Source**: BleepingComputer
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access, Execution, Credential Access
-- **Keywords**: malware, rce, credential
-- **Link**: [https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
+- **Keywords**: breach, rce, credential
+- **Link**: [https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
 
-Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]
-
----
-
-### 🔴 Zero-Click RCE Chain Opens Devices to Takeover via Google Messages
-
-- **Source**: Dark Reading
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: remote code execution, rce
-- **Link**: [https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages)
-
-A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.
+The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]
 
 ---
 
-### 🟠 Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach
+### 🟠 ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: breach, credential
-- **Link**: [https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+- **MITRE Tactics**: —
+- **Keywords**: botnet
+- **Link**: [https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
 
-Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.
+A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.
 
-It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.
-
-Whic
+The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea o
 
 ---
 
-### 🟠 Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets
+### 🟠 New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: exploit
-- **Link**: [https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
+- **MITRE Tactics**: Execution, Credential Access
+- **Keywords**: malware
+- **Link**: [https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
 
-A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.
+Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.
 
-This includes the website of Khaleej Times ("khaleejtimes[.]com"), one of the Gulf's largest English-language newspapers and digital news
-
----
-
-### 🟠 Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: breach, credential
-- **Link**: [https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
-
-Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.
-
-That means replacing the stolen credentials alone can leave the attackers a way 
+"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp a
 
 ---
 
-### 🟠 Financial services giant Voya discloses data breach affecting advisors
+### 🟠 KFC Japan warns of data breach affecting up to 17.45 million customers
 
 - **Source**: BleepingComputer
 - **Severity**: HIGH
 - **MITRE Tactics**: —
 - **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+- **Link**: [https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 
-American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]
-
----
-
-### 🟠 Insurance giant Sompo warns of breach exposing 27.6 million records
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
-
-Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]
+KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
 
 ---
