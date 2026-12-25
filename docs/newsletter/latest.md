@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 24, 2026
+# 🛡️ Daily Threat Intel — December 25, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,73 +8,39 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (7): Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw | Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server | Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
-🟠 HIGH (7): ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories | New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords | KFC Japan warns of data breach affecting up to 17.45 million customers
+🔴 CRITICAL (5): iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap | PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+🟠 HIGH (9): Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian | ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
-
-Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.
-
-The three critical-severity security flaws are listed below -
-
-
-  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injectio
-
----
-
-### 🔴 Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution, Lateral Movement
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
-
-Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
-
-An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, c
-
----
-
-### 🔴 Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit, cve-
-- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerabilities are listed below -
-
-
- 
-
----
-
-### 🔴 Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
+### 🔴 iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
-- **Keywords**: vulnerability, rce
-- **Link**: [https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+- **Keywords**: cve-, rce
+- **Link**: [https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
 
-Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.
+A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
 
-In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports 
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The a
+
+---
+
+### 🔴 PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, exploit
+- **Link**: [https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+
+PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.
+
+The software company said it has received con
 
 ---
 
@@ -114,6 +80,34 @@ The World Wide Web Consortium (W3C) disclosed a security breach that exposed acc
 
 ---
 
+### 🟠 Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Persistence, Credential Access
+- **Keywords**: backdoor
+- **Link**: [https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+
+Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
+
+"It keeps the command set and response formats of earlier builds, but its c
+
+---
+
+### 🟠 Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Persistence
+- **Keywords**: backdoor
+- **Link**: [https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+
+Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
+
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher
+
+---
+
 ### 🟠 ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
 
 - **Source**: The Hacker News
@@ -128,17 +122,15 @@ The people suspected of hijacking a newsroom's confidential tip line seem to hav
 
 ---
 
-### 🟠 New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
+### 🟠 Singapore healthcare data breach impacts 1.1 million people
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: HIGH
-- **MITRE Tactics**: Execution, Credential Access
-- **Keywords**: malware
-- **Link**: [https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
 
-Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.
-
-"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp a
+Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
 
 ---
 
