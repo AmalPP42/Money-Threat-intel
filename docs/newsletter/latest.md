@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 25, 2026
+# 🛡️ Daily Threat Intel — December 26, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,39 +8,39 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (5): iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap | PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
-🟠 HIGH (9): Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords | Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian | ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
+🔴 CRITICAL (4): INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+🟠 HIGH (10): Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
+### 🔴 INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Execution
+- **Keywords**: phishing, rce
+- **Link**: [https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+
+A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
+
+The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 a
+
+---
+
+### 🔴 Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
-- **Keywords**: cve-, rce
-- **Link**: [https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+- **Keywords**: rce
+- **Link**: [https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
 
-A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
 
-Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The a
-
----
-
-### 🔴 PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit
-- **Link**: [https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
-
-PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.
-
-The software company said it has received con
+The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security adviso
 
 ---
 
@@ -68,15 +68,31 @@ MongoDB warned of a critical Ops Manager vulnerability that could let attackers 
 
 ---
 
-### 🔴 W3C resets all account passwords after hackers breach its systems
+### 🟠 Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
 
-- **Source**: BleepingComputer
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution, Credential Access
-- **Keywords**: breach, rce, credential
-- **Link**: [https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
-The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]
+Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
+
+The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain 
+
+---
+
+### 🟠 Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+
+Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
+
+It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds 
 
 ---
 
@@ -94,31 +110,15 @@ Cybersecurity researchers have identified a new generation of a backdoor called 
 
 ---
 
-### 🟠 Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+### 🟠 Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
 
-- **Source**: The Hacker News
+- **Source**: BleepingComputer
 - **Severity**: HIGH
 - **MITRE Tactics**: Persistence
 - **Keywords**: backdoor
-- **Link**: [https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+- **Link**: [https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
 
-Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
-
-The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher
-
----
-
-### 🟠 ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: botnet
-- **Link**: [https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
-
-A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.
-
-The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea o
+Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
 
 ---
 
