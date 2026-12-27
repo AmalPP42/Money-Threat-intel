@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26T13:59:53.122881",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (4): INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks\n\ud83d\udfe0 HIGH (10): Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-27T14:17:38.562956",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (4): INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack\n\ud83d\udfe0 HIGH (10): Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -64,6 +64,31 @@
       ]
     },
     {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Execution"
+      ],
+      "keywords": [
+        "rce"
+      ]
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit",
+        "vulnerability"
+      ]
+    },
+    {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "source": "BleepingComputer",
@@ -120,28 +145,6 @@
       ],
       "keywords": [
         "credential"
-      ]
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Credential Access"
-      ],
-      "keywords": [
-        "vulnerability"
-      ]
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "breach"
       ]
     },
     {
