@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 27, 2026
+# 🛡️ Daily Threat Intel — December 28, 2026
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,39 +8,39 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (4): INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
-🟠 HIGH (10): Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs | Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds | Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+🔴 CRITICAL (5): Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+🟠 HIGH (9): Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation | CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access, Execution
-- **Keywords**: phishing, rce
-- **Link**: [https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
-
-A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
-
-The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 a
-
----
-
-### 🔴 Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
+### 🔴 Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Execution
-- **Keywords**: rce
-- **Link**: [https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
+- **Keywords**: breach, rce
+- **Link**: [https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
 
-Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
+An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
 
-The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security adviso
+The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected
+
+---
+
+### 🔴 Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Execution
+- **Keywords**: vulnerability, rce
+- **Link**: [https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
+
+A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.
+
+The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alo
 
 ---
 
@@ -56,92 +56,92 @@ Florida healthcare system Orlando Health has confirmed that it's recent disrupti
 
 ---
 
-### 🔴 PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+### 🔴 AI Attack Tools are Making Margin Calls on Tech Debt
 
-- **Source**: BleepingComputer
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, breach, exploit
+- **Link**: [https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+
+The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr
+
+---
+
+### 🔴 Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+
+- **Source**: Krebs on Security
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
 - **Keywords**: zero-day, exploit
-- **Link**: [https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+- **Link**: [https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 
-Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
+Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v
 
 ---
 
-### 🟠 Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
+### 🟠 Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+- **MITRE Tactics**: Initial Access, Persistence, Credential Access
+- **Keywords**: backdoor, credential
+- **Link**: [https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
 
-Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
+Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.
 
-The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain 
+The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run
 
 ---
 
-### 🟠 Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+### 🟠 CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Execution
+- **Keywords**: malware, trojan
+- **Link**: [https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)
+
+Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).
+
+The malware kit, according to SafeDep, is split across the three packages so that no single pa
+
+---
+
+### 🟠 Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public
 
 - **Source**: The Hacker News
 - **Severity**: HIGH
 - **MITRE Tactics**: Initial Access
 - **Keywords**: exploit
-- **Link**: [https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+- **Link**: [https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
 
-Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
+Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.
 
-It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds 
-
----
-
-### 🟠 Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Persistence, Credential Access
-- **Keywords**: backdoor
-- **Link**: [https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
-
-Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
-
-"It keeps the command set and response formats of earlier builds, but its c
+HaloPSA is a platform that managed service provider
 
 ---
 
-### 🟠 Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+### 🟠 Mistral AI discloses breach, asks users to rotate credentials
 
 - **Source**: BleepingComputer
 - **Severity**: HIGH
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability
-- **Link**: [https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: breach, credential
+- **Link**: [https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 
-Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
-
----
-
-### 🟠 Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: Persistence
-- **Keywords**: backdoor
-- **Link**: [https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
-
-Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
+Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]
 
 ---
 
-### 🟠 Singapore healthcare data breach impacts 1.1 million people
+### 🟠 Vodafone data breach exposes banking details of some UK customers
 
 - **Source**: BleepingComputer
 - **Severity**: HIGH
 - **MITRE Tactics**: —
 - **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+- **Link**: [https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
 
-Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
+Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]
 
 ---
