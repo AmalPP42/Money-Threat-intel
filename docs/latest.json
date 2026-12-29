@@ -1,77 +1,35 @@
 {
-  "date": "2026-12-28T17:34:24.279055",
-  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (5): Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack\n\ud83d\udfe0 HIGH (9): Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation | CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public\n\u26a0\ufe0f Review all articles below and patch accordingly.",
+  "date": "2026-12-29T15:40:17.294000",
+  "summary": "\ud83d\udcca 15 threats detected today.\n\ud83d\udd34 CRITICAL (4): Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers\n\ud83d\udfe0 HIGH (10): CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws | Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One | Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation\n\u26a0\ufe0f Review all articles below and patch accordingly.",
   "articles": [
     {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "source": "The Hacker News",
       "severity": "medium",
-      "mitre_tactics": [
-        "Initial Access",
-        "Credential Access"
-      ],
+      "mitre_tactics": [],
       "keywords": [
-        "credential"
+        "cve-"
       ]
     },
     {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "source": "The Hacker News",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access",
-        "Persistence",
-        "Credential Access"
-      ],
-      "keywords": [
-        "backdoor",
-        "credential"
-      ]
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "source": "The Hacker News",
-      "severity": "high",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "malware",
-        "trojan"
-      ]
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "source": "The Hacker News",
       "severity": "critical",
       "mitre_tactics": [
+        "Initial Access",
         "Execution"
       ],
       "keywords": [
-        "breach",
-        "rce"
-      ]
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source": "The Hacker News",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
+        "exploit",
         "vulnerability",
-        "rce"
+        "remote code execution"
       ]
     },
     {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "source": "The Hacker News",
       "severity": "high",
       "mitre_tactics": [
@@ -82,8 +40,94 @@
       ]
     },
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access",
+        "Execution"
+      ],
+      "keywords": [
+        "exploit",
+        "vulnerability",
+        "cve-",
+        "rce"
+      ]
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "severity": "critical",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "zero-day",
+        "exploit",
+        "vulnerability"
+      ]
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "keywords": [
+        "breach",
+        "credential"
+      ]
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [],
+      "keywords": [
+        "breach"
+      ]
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "high",
+      "mitre_tactics": [
+        "Initial Access"
+      ],
+      "keywords": [
+        "exploit"
+      ]
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [
@@ -96,8 +140,8 @@
       ]
     },
     {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
@@ -106,25 +150,13 @@
       ]
     },
     {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
       "source": "BleepingComputer",
       "severity": "high",
       "mitre_tactics": [],
       "keywords": [
         "breach"
-      ]
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "source": "BleepingComputer",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Execution"
-      ],
-      "keywords": [
-        "rce"
       ]
     },
     {
@@ -138,21 +170,6 @@
       ]
     },
     {
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-      "source": "Dark Reading",
-      "severity": "high",
-      "mitre_tactics": [
-        "Initial Access",
-        "Execution",
-        "Credential Access"
-      ],
-      "keywords": [
-        "malware",
-        "credential"
-      ]
-    },
-    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
@@ -163,29 +180,6 @@
       "keywords": [
         "zero-day",
         "breach",
-        "exploit"
-      ]
-    },
-    {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source": "Krebs on Security",
-      "severity": "high",
-      "mitre_tactics": [],
-      "keywords": [
-        "botnet"
-      ]
-    },
-    {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "source": "Krebs on Security",
-      "severity": "critical",
-      "mitre_tactics": [
-        "Initial Access"
-      ],
-      "keywords": [
-        "zero-day",
         "exploit"
       ]
     }
