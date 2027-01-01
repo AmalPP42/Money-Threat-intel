@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — December 31, 2026
+# 🛡️ Daily Threat Intel — January 01, 2027
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,55 +8,63 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (6): Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds
-🟠 HIGH (6): Zoho confirms data breach after hackers compromise employee accounts | Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes | Apache Software Foundation discloses breach, resets credentials
+🔴 CRITICAL (5): AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates | ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
+🟠 HIGH (8): Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
 
-### 🔴 Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Execution
-- **Keywords**: breach, rce
-- **Link**: [https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
-
-Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.
-
-The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.
-
-The
-
----
-
-### 🔴 CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
+### 🔴 AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
 - **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, cve-
-- **Link**: [https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+- **Keywords**: exploit, vulnerability
+- **Link**: [https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The Trellix HX Console
+Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no long
 
 ---
 
-### 🔴 Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds
+### 🔴 ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates
 
 - **Source**: The Hacker News
 - **Severity**: CRITICAL
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, vulnerability, cve-
-- **Link**: [https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+- **MITRE Tactics**: Initial Access, Execution, Credential Access
+- **Keywords**: vulnerability, rce, credential
+- **Link**: [https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
 
-A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.
+ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-te
 
-The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries f
+---
+
+### 🔴 ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Impact
+- **Keywords**: ransomware, breach
+- **Link**: [https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+
+Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.
+
+AI
+
+---
+
+### 🔴 ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: —
+- **Keywords**: zero-day, breach, vulnerability
+- **Link**: [https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+
+ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.
+
+According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted i
 
 ---
 
@@ -72,74 +80,68 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
 
 ---
 
-### 🔴 Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+### 🟠 Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets
 
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: breach, exploit, vulnerability, credential
+- **Link**: [https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+
+Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+
+"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and 
+
+---
+
+### 🟠 Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+
+Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
+
+The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to quer
+
+---
+
+### 🟠 CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
 - **MITRE Tactics**: Initial Access
-- **Keywords**: zero-day, exploit
-- **Link**: [https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+- **Keywords**: exploit, cve-
+- **Link**: [https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
 
-Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
 
----
-
-### 🔴 CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
-
-- **Source**: Krebs on Security
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware
-- **Link**: [https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
-
-The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers 
+The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vul
 
 ---
 
-### 🟠 Zoho confirms data breach after hackers compromise employee accounts
+### 🟠 New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit
+- **Link**: [https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
+
+A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]
+
+---
+
+### 🟠 Anthropic confirms failed cyberattacks amid Google AI breach
 
 - **Source**: BleepingComputer
 - **Severity**: HIGH
 - **MITRE Tactics**: —
 - **Keywords**: breach
-- **Link**: [https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+- **Link**: [https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
 
-Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]
-
----
-
-### 🟠 Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: Execution
-- **Keywords**: malware
-- **Link**: [https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
-
-An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]
-
----
-
-### 🟠 Apache Software Foundation discloses breach, resets credentials
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access, Credential Access
-- **Keywords**: breach, credential
-- **Link**: [https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
-
-The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]
-
----
-
-### 🟠 26-year-old Linux glibc flaw gives hackers root on most distros
-
-- **Source**: BleepingComputer
-- **Severity**: HIGH
-- **MITRE Tactics**: Privilege Escalation
-- **Keywords**: privilege escalation
-- **Link**: [https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)
-
-A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]
+Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
 
 ---
