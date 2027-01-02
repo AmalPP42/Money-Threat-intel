@@ -1,4 +1,4 @@
-# 🛡️ Daily Threat Intel — January 01, 2027
+# 🛡️ Daily Threat Intel — January 02, 2027
 
 > **Automated daily briefing** covering the most critical cybersecurity 
 > threats from 9 leading security news sources.
@@ -8,13 +8,27 @@
 ## 📊 Analyst Briefing
 
 📊 15 threats detected today.
-🔴 CRITICAL (5): AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates | ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
-🟠 HIGH (8): Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation
+🔴 CRITICAL (5): Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates
+🟠 HIGH (7): New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
 ⚠️ Review all articles below and patch accordingly.
 
 ---
 
 ## 🔍 Top Threats
+
+### 🔴 Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software
+
+- **Source**: The Hacker News
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access, Credential Access
+- **Keywords**: zero-day, breach, exploit
+- **Link**: [https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)
+
+AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday.
+
+Those users must set a new p
+
+---
 
 ### 🔴 AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
 
@@ -40,34 +54,6 @@ ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanne
 
 ---
 
-### 🔴 ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: Impact
-- **Keywords**: ransomware, breach
-- **Link**: [https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
-
-Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.
-
-AI
-
----
-
-### 🔴 ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
-
-- **Source**: The Hacker News
-- **Severity**: CRITICAL
-- **MITRE Tactics**: —
-- **Keywords**: zero-day, breach, vulnerability
-- **Link**: [https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
-
-ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.
-
-According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted i
-
----
-
 ### 🔴 AI Attack Tools are Making Margin Calls on Tech Debt
 
 - **Source**: Krebs on Security
@@ -80,6 +66,32 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
 
 ---
 
+### 🔴 Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+
+- **Source**: Krebs on Security
+- **Severity**: CRITICAL
+- **MITRE Tactics**: Initial Access
+- **Keywords**: zero-day, exploit
+- **Link**: [https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+
+Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v
+
+---
+
+### 🟠 New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction
+
+- **Source**: The Hacker News
+- **Severity**: HIGH
+- **MITRE Tactics**: Initial Access
+- **Keywords**: exploit, cve-
+- **Link**: [https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
+
+The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.
+
+The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n o
+
+---
+
 ### 🟠 Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets
 
 - **Source**: The Hacker News
@@ -88,37 +100,9 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
 - **Keywords**: breach, exploit, vulnerability, credential
 - **Link**: [https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
 
-Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
 
-"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and 
-
----
-
-### 🟠 Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: —
-- **Keywords**: breach
-- **Link**: [https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
-
-Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
-
-The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to quer
-
----
-
-### 🟠 CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation
-
-- **Source**: The Hacker News
-- **Severity**: HIGH
-- **MITRE Tactics**: Initial Access
-- **Keywords**: exploit, cve-
-- **Link**: [https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
-
-The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vul
+"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and a
 
 ---
 
@@ -143,5 +127,17 @@ A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, 
 - **Link**: [https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
 
 Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
+
+---
+
+### 🟠 Vail Resorts data breach exposed personal info of 8.9 million guests
+
+- **Source**: BleepingComputer
+- **Severity**: HIGH
+- **MITRE Tactics**: —
+- **Keywords**: breach
+- **Link**: [https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+
+Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]
 
 ---
